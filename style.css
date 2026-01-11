@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1f2933; /* Dark slate / blue-grey */
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #ffffff;
+}
+
+.container {
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game {
+  height: 60vmin;
+  width: 60vmin;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5vmin;
+}
+
+/* 3D Button Styling for Game Cells */
+.game button {
+  height: 18vmin;
+  width: 18vmin;
+  border-radius: 1rem;
+  border: none;
+  font-size: 8vmin;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #323f4b; /* Dark button face */
+  color: #f8fafc;
+  /* 3D Shadow Effect */
+  box-shadow: 
+    0 0.8vmin 0 #102a43, /* Deep shadow for thickness */
+    0 1vmin 10px rgba(0,0,0,0.5); /* Drop shadow */
+  transition: all 0.1s ease;
+  position: relative;
+  top: 0;
+}
+
+.game button:active {
+  top: 0.8vmin; /* Move down to simulate press */
+  box-shadow: 
+    0 0 0 #102a43, 
+    inset 0 0 5px rgba(0,0,0,0.5);
+}
+
+/* Specific Colors for X and O */
+.x {
+  color: #3b82f6; /* Neon Blue */
+  text-shadow: 0 0 15px rgba(59, 130, 246, 0.6);
+}
+
+.o {
+  color: #ef4444; /* Neon Red */
+  text-shadow: 0 0 15px rgba(239, 68, 68, 0.6);
+}
+
+/* Reset Button Styling */
+#reset {
+  padding: 1rem 2rem;
+  font-size: 1.25rem;
+  font-weight: bold;
+  border-radius: 1rem;
+  border: none;
+  background-color: #8b5cf6; /* Violet */
+  color: #ffffff;
+  cursor: pointer;
+  box-shadow: 
+    0 6px 0 #5b21b6, 
+    0 10px 15px rgba(0,0,0,0.3);
+  transition: all 0.1s ease;
+  position: relative;
+  top: 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#reset:active {
+  top: 6px;
+  box-shadow: 
+    0 0 0 #5b21b6, 
+    inset 0 0 5px rgba(0,0,0,0.3);
+}
+
+#tic {
+  margin-top: 2rem;
+  font-size: 3.5rem;
+  color: #f8fafc;
+  text-shadow: 4px 4px 0 #0f172a;
+  letter-spacing: 2px;
+}
